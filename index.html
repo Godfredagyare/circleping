@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CirclePing — Family & Device Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS v3.4.17, compiled (no Play CDN) -->
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.-mr-1{margin-right:-.25rem}.-mt-1{margin-top:-.25rem}.mr-1{margin-right:.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-16{height:4rem}.h-2{height:.5rem}.h-28{height:7rem}.h-3{height:.75rem}.h-4{height:1rem}.h-40{height:10rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[280px\]{max-height:280px}.min-h-\[140px\]{min-height:140px}.min-h-\[40px\]{min-height:40px}.min-h-\[44px\]{min-height:44px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-16{width:4rem}.w-2{width:.5rem}.w-28{width:7rem}.w-3{width:.75rem}.w-32{width:8rem}.w-4{width:1rem}.w-40{width:10rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.min-w-\[120px\]{min-width:120px}.min-w-\[200px\]{min-width:200px}.max-w-4xl{max-width:56rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-pointer{cursor:pointer}.resize{resize:both}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-amber-500\/30{border-color:rgba(245,158,11,.3)}.border-amber-500\/40{border-color:rgba(245,158,11,.4)}.border-emerald-500\/25{border-color:rgba(16,185,129,.25)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/35{border-color:rgba(16,185,129,.35)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-rose-400\/40{border-color:rgba(251,113,133,.4)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-rose-500\/60{border-color:rgba(244,63,94,.6)}.border-sky-500\/30{border-color:rgba(14,165,233,.3)}.border-sky-500\/40{border-color:rgba(14,165,233,.4)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-slate-800\/80{border-color:rgba(30,41,59,.8)}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-amber-950\/60{background-color:rgba(69,26,3,.6)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-black\/75{background-color:rgba(0,0,0,.75)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-rose-400{--tw-bg-opacity:1;background-color:rgb(251 113 133/var(--tw-bg-opacity,1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-rose-950\/90{background-color:rgba(76,5,25,.9)}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-500\/10{background-color:rgba(14,165,233,.1)}.bg-sky-500\/15{background-color:rgba(14,165,233,.15)}.bg-slate-400{--tw-bg-opacity:1;background-color:rgb(148 163 184/var(--tw-bg-opacity,1))}.bg-slate-500{--tw-bg-opacity:1;background-color:rgb(100 116 139/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23/var(--tw-bg-opacity,1))}.bg-slate-950\/80{background-color:rgba(2,6,23,.8)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgba(52,211,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pl-3{padding-left:.75rem}.pl-5{padding-left:1.25rem}.pt-0\.5{padding-top:.125rem}.pt-1{padding-top:.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199/var(--tw-text-opacity,1))}.text-amber-100\/90{color:hsla(48,96%,89%,.9)}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-200\/80{color:hsla(48,97%,77%,.8)}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-200\/90{color:rgba(254,205,211,.9)}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-rose-950{--tw-text-opacity:1;color:rgb(76 5 25/var(--tw-text-opacity,1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.underline-offset-2{text-underline-offset:2px}.placeholder-slate-500::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(100 116 139/var(--tw-placeholder-opacity,1))}.placeholder-slate-500::placeholder{--tw-placeholder-opacity:1;color:rgb(100 116 139/var(--tw-placeholder-opacity,1))}.accent-amber-500{accent-color:#f59e0b}.accent-emerald-500{accent-color:#10b981}.opacity-75{opacity:.75}.opacity-80{opacity:.8}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-emerald-400\/50{--tw-shadow-color:rgba(52,211,153,.5);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-500\/20{--tw-shadow-color:rgba(16,185,129,.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-rose-600\/25{--tw-shadow-color:rgba(225,29,72,.25);--tw-shadow:var(--tw-shadow-colored)}.outline{outline-style:solid}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px)}.backdrop-blur,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.last\:border-0:last-child{border-width:0}.hover\:bg-amber-500\/10:hover{background-color:rgba(245,158,11,.1)}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.hover\:bg-emerald-500\/25:hover{background-color:rgba(16,185,129,.25)}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.hover\:bg-rose-500\/30:hover{background-color:rgba(244,63,94,.3)}.hover\:bg-sky-400:hover{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.hover\:bg-slate-800\/80:hover{background-color:rgba(30,41,59,.8)}.hover\:text-emerald-300:hover{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.hover\:text-rose-400:hover{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.hover\:text-slate-200:hover{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.hover\:opacity-100:hover{opacity:1}.focus\:border-emerald-500:focus{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:block{display:block}.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0b0f14;
+      color: #f3f4f6;
+    }
+    #map {
+      height: 360px;
+      width: 100%;
+      border-radius: 1rem;
+      z-index: 1;
+    }
+    #map.pin-mode { cursor: crosshair; }
+
+    /* ---- MiniMap (built-in, no external map library) ---- */
+    .mm {
+      position: relative;
+      overflow: hidden;
+      background-color: #1e293b;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.10) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.10) 1px, transparent 1px);
+      background-size: 32px 32px;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: grab;
+    }
+    .mm.dragging { cursor: grabbing; }
+    .mm-tiles, .mm-markers { position: absolute; inset: 0; }
+    .mm-tiles img {
+      position: absolute; left: 0; top: 0;
+      width: 256px; height: 256px; max-width: none;
+      pointer-events: none;
+    }
+    .mm-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .mm-markers { pointer-events: none; }
+    .mm-marker {
+      position: absolute; left: 0; top: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: none; border: 0; padding: 0; border-radius: 9999px;
+      pointer-events: auto; cursor: pointer;
+    }
+    .mm-popup {
+      position: absolute; left: 0; top: 0; z-index: 20;
+      min-width: 140px; max-width: 220px;
+      padding: 8px 30px 8px 10px;
+      border-radius: 10px;
+      background: #0f172a; color: #e2e8f0;
+      border: 1px solid #334155;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      font-size: 13px; line-height: 1.35;
+      cursor: default;
+    }
+    .mm-popup[hidden] { display: none; }
+    .mm-popup strong { display: block; color: #fff; }
+    .mm-popup-close {
+      position: absolute; top: 2px; right: 2px;
+      width: 28px; height: 28px; border-radius: 6px;
+      color: #94a3b8; font-size: 16px;
+    }
+    .mm-popup-close:hover { color: #fff; background: #1e293b; }
+    .mm-zoom {
+      position: absolute; top: 10px; left: 10px; z-index: 10;
+      display: flex; flex-direction: column;
+      border-radius: 10px; overflow: hidden;
+      border: 1px solid #334155;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+    .mm-zoom button {
+      width: 40px; height: 40px;
+      background: #0f172a; color: #e2e8f0;
+      font-size: 20px; font-weight: 600; line-height: 1;
+    }
+    .mm-zoom button + button { border-top: 1px solid #334155; }
+    .mm-zoom button:hover:not(:disabled) { background: #1e293b; }
+    .mm-zoom button:disabled { color: #475569; cursor: default; }
+    .mm-attr {
+      position: absolute; right: 0; bottom: 0; z-index: 10;
+      padding: 1px 6px; border-top-left-radius: 6px;
+      background: rgba(15, 23, 42, 0.75); color: #cbd5e1;
+      font-size: 11px;
+    }
+    .mm-notice {
+      position: absolute; left: 50%; bottom: 28px; z-index: 10;
+      transform: translateX(-50%);
+      width: max-content; max-width: calc(100% - 24px);
+      padding: 6px 10px; border-radius: 8px;
+      background: rgba(15, 23, 42, 0.9); color: #cbd5e1;
+      border: 1px solid #334155;
+      font-size: 12px; text-align: center;
+    }
+    .mm-notice[hidden] { display: none; }
+    :focus-visible {
+      outline: 2px solid #34d399;
+      outline-offset: 2px;
+    }
+    .radar-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #10b981;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.35);
+    }
+    .radar-dot.sos-active {
+      background: #f43f5e;
+      box-shadow: 0 0 0 10px rgba(244, 63, 94, 0.45);
+      animation: sosPulse 1s infinite;
+    }
+    @keyframes sosPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    .member-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background: #38bdf8;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.3);
+    }
+    .radar-sweep {
+      animation: radarSpin 2.4s linear infinite;
+    }
+    @keyframes radarSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Screen-reader announcements (always in the DOM so updates are read) -->
+  <div id="liveRegion" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Header -->
+  <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur px-4 py-3">
+    <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center shadow-lg shadow-emerald-500/20" aria-hidden="true">
+          <span class="w-4 h-4 rounded-full bg-slate-900 border-2 border-white"></span>
+        </div>
+        <div>
+          <h1 class="text-base font-bold tracking-tight text-white">CirclePing</h1>
+          <p class="text-xs text-slate-400">Prototype · data stays on this device</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <span id="statusBadge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-slate-800 text-slate-200 border border-slate-700">
+          <span id="statusDot" class="w-2 h-2 rounded-full bg-slate-400" aria-hidden="true"></span>
+          <span id="statusText">Location off</span>
+        </span>
+        <button id="shareBtn" type="button" aria-pressed="false" class="min-h-[44px] px-4 rounded-lg text-sm font-semibold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition">
+          Share My Location
+        </button>
+        <button id="sosBtn" type="button" aria-haspopup="dialog" class="min-h-[44px] px-4 rounded-lg text-sm font-bold bg-rose-600 hover:bg-rose-500 text-white shadow-lg shadow-rose-600/25 transition">
+          SOS
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto p-4 space-y-4">
+    <!-- Active SOS Banner -->
+    <section id="sosBanner" aria-labelledby="sosBannerTitle" class="hidden rounded-xl bg-rose-950/90 border border-rose-500/60 p-4 text-sm text-rose-100 space-y-3">
+      <div class="space-y-1">
+        <h2 id="sosBannerTitle" class="font-bold text-rose-200 uppercase tracking-wide">SOS mode is on</h2>
+        <p class="text-rose-100">Nobody has been contacted automatically. Use these buttons to get help.</p>
+        <p id="sosCoordsText" class="text-rose-200/90 font-mono text-xs"></p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <a id="sosCallLink" href="tel:911" class="min-h-[44px] inline-flex items-center justify-center rounded-lg text-sm font-bold bg-rose-600 hover:bg-rose-500 text-white transition">
+          Call 911
+        </a>
+        <a id="smsSosLink" href="sms:" class="min-h-[44px] inline-flex items-center justify-center rounded-lg text-sm font-semibold bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/40 text-rose-100 transition text-center px-2">
+          Text My Location
+        </a>
+        <button id="copySosLinkBtn" type="button" class="min-h-[44px] rounded-lg text-sm font-medium bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/40 text-rose-100 transition">
+          Copy Map Link
+        </button>
+        <button id="endSosBtn" type="button" class="min-h-[44px] rounded-lg text-sm font-semibold bg-white text-rose-950 hover:bg-rose-100 transition">
+          End SOS
+        </button>
+      </div>
+    </section>
+
+    <!-- Toast -->
+    <div id="alertToast" class="hidden rounded-xl px-4 py-2 text-sm font-medium flex items-center justify-between gap-2 border">
+      <span id="alertToastText"></span>
+      <div class="flex items-center gap-1 shrink-0">
+        <button id="toastActionBtn" type="button" class="hidden min-h-[40px] px-3 font-semibold underline underline-offset-2">Undo</button>
+        <button id="dismissToastBtn" type="button" aria-label="Dismiss notification" class="min-h-[40px] px-3 underline underline-offset-2 opacity-80 hover:opacity-100">Dismiss</button>
+      </div>
+    </div>
+
+    <!-- Info & Controls -->
+    <div class="rounded-xl bg-slate-900 border border-slate-800 px-4 py-3 text-sm text-slate-300 space-y-1">
+      <p id="infoMessage">Tap Share My Location to start, or Distance on a Circle member.</p>
+      <div class="flex flex-wrap items-center gap-x-5">
+        <label class="inline-flex items-center gap-2 min-h-[44px] cursor-pointer">
+          <input id="trailToggle" type="checkbox" checked class="w-4 h-4 accent-emerald-500 cursor-pointer" />
+          <span>Show trail (<span id="trailCount">0</span>)</span>
+        </label>
+        <button id="clearTrailBtn" type="button" class="min-h-[44px] text-slate-400 hover:text-slate-200 underline underline-offset-2">
+          Clear trail
+        </button>
+        <label class="inline-flex items-center gap-2 min-h-[44px] cursor-pointer">
+          <input id="demoPinToggle" type="checkbox" class="w-4 h-4 accent-amber-500 cursor-pointer" />
+          <span>Demo: tap map to set my pin</span>
+        </label>
+        <button id="centerMeBtn" type="button" class="min-h-[44px] text-emerald-400 hover:text-emerald-300 font-medium underline underline-offset-2">
+          Center on me
+        </button>
+      </div>
+      <form id="manualLocForm" class="flex flex-wrap items-center gap-2 pt-1" novalidate>
+        <label for="manualLocInput" class="text-slate-400 shrink-0">Or enter my location</label>
+        <input id="manualLocInput" type="text" inputmode="text" autocomplete="off" placeholder="38.8951, -77.0364 or a Google Maps link" class="flex-1 min-w-[200px] min-h-[44px] rounded-lg bg-slate-950 border border-slate-700 px-3 text-base text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+        <button id="manualLocBtn" type="button" class="min-h-[44px] px-4 rounded-lg text-sm font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition shrink-0">Set</button>
+      </form>
+    </div>
+
+    <!-- Shown when the viewer (e.g. an in-app preview) blocks GPS or map images -->
+    <section id="envHelp" aria-labelledby="envHelpTitle" class="hidden rounded-xl bg-amber-950/60 border border-amber-500/40 p-4 text-sm text-amber-100 space-y-2">
+      <div class="flex items-start justify-between gap-3">
+        <h2 id="envHelpTitle" class="font-semibold text-amber-200">This preview is blocking <span id="envHelpWhat">location and street maps</span></h2>
+        <button id="envHelpClose" type="button" aria-label="Hide this message" class="w-9 h-9 -mt-1 -mr-1 rounded-lg text-lg text-amber-200/80 hover:bg-amber-500/10 shrink-0">×</button>
+      </div>
+      <p>In-app previews run pages in a locked-down frame that won't share GPS or load map images from other sites. Nothing is wrong with your phone or the app.</p>
+      <ul class="list-disc pl-5 space-y-1 text-amber-100/90">
+        <li><strong>Right now:</strong> type your location in the box above, paste a Google Maps link, or turn on demo pin mode and tap the map.</li>
+        <li><strong>For real GPS and street maps:</strong> open the page in Safari or Chrome from an <code>https://</code> web address, e.g. by uploading <code>index.html</code> to GitHub Pages or another static host. On a computer, opening the file directly in Chrome also works.</li>
+      </ul>
+    </section>
+
+    <!-- Map -->
+    <section class="rounded-2xl bg-slate-900 border border-slate-800 p-2 shadow-xl">
+      <div id="map" role="region" aria-label="Map of your Circle"></div>
+    </section>
+
+    <!-- Geofence -->
+    <section class="rounded-xl bg-slate-900 border border-slate-800 p-4 space-y-3" aria-labelledby="zoneHeading">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <h2 id="zoneHeading" class="text-sm font-semibold text-white">Home Zone</h2>
+          <span id="zoneStatusBadge" class="px-2 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">
+            Location unknown
+          </span>
+        </div>
+        <button id="setZoneHereBtn" type="button" class="min-h-[44px] px-3 rounded-lg text-sm font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          Move Home Zone to My Pin
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4">
+        <label for="radiusSlider" class="text-sm text-slate-400 shrink-0">
+          Radius: <strong id="radiusValue" class="text-slate-200">400 m</strong>
+        </label>
+        <input id="radiusSlider" type="range" min="150" max="1000" step="50" value="400" class="flex-1 min-h-[44px] accent-emerald-500 cursor-pointer" />
+        <span id="distanceText" class="text-sm font-mono text-slate-400 shrink-0">—</span>
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- Circle -->
+      <section class="space-y-2.5" aria-labelledby="circleHeading">
+        <div class="flex items-center justify-between">
+          <h2 id="circleHeading" class="text-sm font-semibold text-slate-200">Your Circle</h2>
+          <button id="resetDemoBtn" type="button" class="min-h-[44px] text-sm text-slate-400 hover:text-slate-200 underline underline-offset-2">
+            Reset Demo
+          </button>
+        </div>
+
+        <form id="addMemberForm" class="flex flex-wrap gap-2" novalidate>
+          <label for="memberNameInput" class="sr-only">Member name</label>
+          <input id="memberNameInput" type="text" maxlength="28" autocomplete="off" placeholder="Name (e.g. Mom)" class="flex-1 min-w-[120px] min-h-[44px] rounded-lg bg-slate-900 border border-slate-700 px-3 text-base text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+          <label for="memberPlaceInput" class="sr-only">Place (optional)</label>
+          <input id="memberPlaceInput" type="text" maxlength="28" autocomplete="off" placeholder="Place (e.g. Work)" class="w-32 min-h-[44px] rounded-lg bg-slate-900 border border-slate-700 px-3 text-base text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+          <button id="addMemberBtn" type="button" class="min-h-[44px] px-4 rounded-lg text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition shrink-0">
+            + Add
+          </button>
+        </form>
+        <p class="text-xs text-slate-500">Demo members are placed near you at random; they don't share real locations.</p>
+
+        <ul id="memberList" class="space-y-2.5"></ul>
+      </section>
+
+      <!-- Activity -->
+      <section class="space-y-2.5" aria-labelledby="activityHeading">
+        <div class="flex items-center justify-between min-h-[44px]">
+          <h2 id="activityHeading" class="text-sm font-semibold text-slate-200">Safety &amp; Zone Activity</h2>
+          <span class="text-xs text-slate-400">Saved on this device</span>
+        </div>
+        <ul id="activityFeed" class="rounded-xl bg-slate-900 border border-slate-800 p-3 space-y-1 min-h-[140px] max-h-[280px] overflow-y-auto text-sm"></ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- SOS Confirmation Modal -->
+  <div id="sosModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div role="dialog" aria-modal="true" aria-labelledby="sosModalTitle" aria-describedby="sosModalDesc" class="w-full max-w-sm rounded-2xl bg-slate-900 border border-slate-700 p-5 space-y-4 shadow-2xl">
+      <div class="space-y-2">
+        <h2 id="sosModalTitle" class="text-base font-bold text-white">Turn on SOS mode?</h2>
+        <p id="sosModalDesc" class="text-sm text-slate-300 leading-relaxed">
+          CirclePing can't contact anyone for you yet. SOS mode starts live location, marks your pin as an emergency and gives you one-tap buttons to call 911 or text your location to someone.
+        </p>
+        <p class="text-sm font-semibold text-rose-300">If you're in danger, call 911 now.</p>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button id="cancelSosBtn" type="button" class="min-h-[44px] rounded-lg text-sm font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+          Cancel
+        </button>
+        <a href="tel:911" class="min-h-[44px] inline-flex items-center justify-center rounded-lg text-sm font-bold bg-white text-rose-950 hover:bg-rose-100 transition">
+          Call 911
+        </a>
+        <button id="confirmSosBtn" type="button" class="min-h-[44px] rounded-lg text-sm font-bold bg-rose-600 hover:bg-rose-500 text-white transition">
+          Turn On
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Distance Check Modal -->
+  <div id="radarModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div role="dialog" aria-modal="true" aria-labelledby="radarTargetName" aria-describedby="radarDistanceText" class="w-full max-w-sm rounded-2xl bg-slate-900 border border-slate-700 p-5 space-y-4 shadow-2xl text-center">
+      <div class="flex items-start justify-between gap-2 text-left">
+        <div class="min-w-0">
+          <p class="text-xs uppercase tracking-wide text-slate-500">Distance check</p>
+          <h2 id="radarTargetName" class="text-base font-bold text-white truncate">Member</h2>
+          <p id="radarTargetStatus" class="text-sm text-slate-400"></p>
+        </div>
+        <button id="closeRadarBtn" type="button" class="min-h-[44px] px-3 rounded-lg text-sm bg-slate-800 hover:bg-slate-700 text-slate-300 transition shrink-0">
+          Close
+        </button>
+      </div>
+
+      <div class="relative w-40 h-40 mx-auto rounded-full bg-slate-950 border-2 border-emerald-500/40 flex items-center justify-center overflow-hidden" aria-hidden="true">
+        <div class="absolute w-28 h-28 rounded-full border border-emerald-500/25"></div>
+        <div class="absolute w-16 h-16 rounded-full border border-emerald-500/35"></div>
+        <div class="radar-sweep absolute inset-0 rounded-full" style="background: conic-gradient(from 0deg, rgba(16, 185, 129, 0.35), transparent 70deg);"></div>
+        <div class="relative z-10 w-4 h-4 rounded-full bg-emerald-400 border-2 border-white shadow-lg shadow-emerald-400/50"></div>
+      </div>
+
+      <div class="rounded-xl bg-slate-950 border border-slate-800 p-3 space-y-1">
+        <p id="radarDistanceText" class="text-lg font-bold text-emerald-400">—</p>
+        <p id="radarSignalText" class="text-sm text-slate-400"></p>
+      </div>
+
+      <p class="text-xs text-slate-500 text-left">
+        Ringing their phone needs CirclePing installed on their device, which isn't available yet. The beep below plays on this device.
+      </p>
+
+      <div class="flex items-center gap-2">
+        <button id="playPingSoundBtn" type="button" class="flex-1 min-h-[44px] px-4 rounded-xl text-sm font-bold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition">
+          Play Beep Here
+        </button>
+        <button id="focusRadarTargetBtn" type="button" class="min-h-[44px] px-4 rounded-xl text-sm font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          Show on Map
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    'use strict';
+
+    // ---------- Constants ----------
+    const STORAGE_KEY = 'circleping_state_v1';
+    const MAX_ALERTS = 50;
+    const MAX_TRAIL = 500;
+    const ZONE_HYSTERESIS_M = 20; // ignore GPS jitter right at the zone edge
+    const DEFAULT_CENTER = [38.8951, -77.0364];
+    const ALERT_TYPES = ['sos', 'arrival', 'departure', 'ping', 'info'];
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // ---------- Helpers ----------
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (c) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+    const isNum = (n) => typeof n === 'number' && Number.isFinite(n);
+    function cleanText(v, fallback, max) {
+      return typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : fallback;
+    }
+    function formatDistance(m) {
+      return m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(2)} km`;
+    }
+    function timeAgo(ts) {
+      if (!isNum(ts)) return 'Unknown';
+      const s = Math.max(0, Math.round((Date.now() - ts) / 1000));
+      if (s < 45) return 'Just now';
+      const m = Math.round(s / 60);
+      if (m < 60) return `${m} min ago`;
+      const h = Math.round(m / 60);
+      if (h < 24) return `${h} hr ago`;
+      const d = Math.round(h / 24);
+      return `${d} day${d > 1 ? 's' : ''} ago`;
+    }
+    function formatAlertTime(item) {
+      if (!isNum(item.ts)) return item.time || '';
+      const d = new Date(item.ts);
+      const time = d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+      if (d.toDateString() === new Date().toDateString()) return time;
+      return `${d.toLocaleDateString([], { month: 'short', day: 'numeric' })}, ${time}`;
+    }
+    function flyTo(latlng, zoom) {
+      if (prefersReducedMotion) map.setView(latlng, zoom);
+      else map.flyTo(latlng, zoom, { duration: 0.6 });
+    }
+
+    // ---------- Persistence ----------
+    function getDefaultData() {
+      return {
+        members: [{
+          id: 'alex',
+          name: 'Alex (Demo Member)',
+          lat: 38.9096,
+          lng: -77.0434,
+          status: 'At Dupont Circle',
+          updatedAt: Date.now() - 2 * 60 * 1000
+        }],
+        geofence: { name: 'Home', lat: DEFAULT_CENTER[0], lng: DEFAULT_CENTER[1], radius: 400 },
+        alerts: []
+      };
+    }
+
+    function sanitizeMember(m) {
+      if (!m || !isNum(m.lat) || !isNum(m.lng)) return null;
+      return {
+        id: typeof m.id === 'string' ? m.id : 'm_' + Math.random().toString(36).slice(2),
+        name: cleanText(m.name, 'Unnamed', 40),
+        lat: m.lat,
+        lng: m.lng,
+        status: cleanText(m.status, 'Shared Location', 40),
+        updatedAt: isNum(m.updatedAt) ? m.updatedAt : null // old saves used text like "2 mins ago"
+      };
+    }
+
+    function sanitizeAlert(a) {
+      if (!a || typeof a.message !== 'string') return null;
+      return {
+        message: a.message.slice(0, 120),
+        type: ALERT_TYPES.includes(a.type) ? a.type : 'info',
+        ts: isNum(a.ts) ? a.ts : null,
+        time: typeof a.time === 'string' ? a.time : ''
+      };
+    }
+
+    function loadSavedData() {
+      const fallback = getDefaultData();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        const g = parsed.geofence;
+        return {
+          members: Array.isArray(parsed.members) ? parsed.members.map(sanitizeMember).filter(Boolean) : fallback.members,
+          geofence: g && isNum(g.lat) && isNum(g.lng)
+            ? { name: 'Home', lat: g.lat, lng: g.lng, radius: isNum(g.radius) ? Math.min(1000, Math.max(150, g.radius)) : 400 }
+            : fallback.geofence,
+          alerts: Array.isArray(parsed.alerts) ? parsed.alerts.map(sanitizeAlert).filter(Boolean).slice(0, MAX_ALERTS) : []
+        };
+      } catch (_) {
+        return fallback;
+      }
+    }
+
+    function saveData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          members: state.members,
+          geofence: { name: state.geofence.name, lat: state.geofence.lat, lng: state.geofence.lng, radius: state.geofence.radius },
+          alerts: state.alerts.slice(0, MAX_ALERTS)
+        }));
+      } catch (_) {}
+    }
+
+    const saved = loadSavedData();
+
+    // ---------- State ----------
+    const state = {
+      sharing: false,
+      locating: false,
+      sosActive: false,
+      showTrail: true,
+      demoPinMode: false,
+      radarTargetId: null,
+      you: {
+        id: 'you',
+        name: 'You (This Device)',
+        lat: DEFAULT_CENTER[0],
+        lng: DEFAULT_CENTER[1],
+        hasFix: false,
+        source: null,
+        status: 'Location off',
+        updatedAt: null,
+        isSelf: true
+      },
+      members: saved.members,
+      geofence: { ...saved.geofence, wasInside: null }, // null = no baseline yet this session
+      history: [],
+      alerts: saved.alerts
+    };
+
+    // ---------- MiniMap: a small, dependency-free slippy map ----------
+    // Web Mercator tiles + SVG overlays + HTML markers. Pan (drag/keys), zoom
+    // (buttons, wheel, double-click, pinch). If tiles can't load, a grid shows
+    // instead, so the map is never blank.
+    const MiniMap = (() => {
+      const TILE = 256;
+      const MAX_LAT = 85.0511287798;
+      const EARTH_CIRC = 40075016.686;
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+      function project(lat, lng, z) {
+        const scale = TILE * 2 ** z;
+        const s = Math.sin(clamp(lat, -MAX_LAT, MAX_LAT) * Math.PI / 180);
+        return {
+          x: (lng + 180) / 360 * scale,
+          y: (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * scale
+        };
+      }
+      function unproject(x, y, z) {
+        const scale = TILE * 2 ** z;
+        const n = Math.PI - 2 * Math.PI * y / scale;
+        const lng = ((x / scale * 360 - 180) + 540) % 360 - 180;
+        return { lat: clamp(180 / Math.PI * Math.atan(Math.sinh(n)), -MAX_LAT, MAX_LAT), lng };
+      }
+      function distance(a, b) { // haversine, meters; a/b = [lat, lng]
+        const R = 6371008.8;
+        const rad = Math.PI / 180;
+        const dLat = (b[0] - a[0]) * rad;
+        const dLng = (b[1] - a[1]) * rad;
+        const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * rad) * Math.cos(b[0] * rad) * Math.sin(dLng / 2) ** 2;
+        return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+      }
+
+      function createMap(el, opts) {
+        const minZoom = opts.minZoom ?? 3;
+        const maxZoom = opts.maxZoom ?? 19;
+        let center = { lat: opts.center[0], lng: opts.center[1] };
+        let zoom = clamp(Math.round(opts.zoom), minZoom, maxZoom);
+        let w = 0;
+        let h = 0;
+        let raf = 0;
+        let anim = 0;
+        let tileLoads = 0;
+        const layers = new Set();
+        const tileCache = new Map();
+        const clickHandlers = [];
+
+        el.classList.add('mm');
+        el.tabIndex = 0;
+        el.setAttribute('aria-roledescription', 'map');
+        el.innerHTML = `
+          <div class="mm-tiles"></div>
+          <svg class="mm-overlay" aria-hidden="true"></svg>
+          <div class="mm-markers"></div>
+          <div class="mm-popup" hidden>
+            <button type="button" class="mm-popup-close" aria-label="Close popup">×</button>
+            <strong class="mm-popup-title"></strong>
+            <span class="mm-popup-text"></span>
+          </div>
+          <div class="mm-zoom">
+            <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+            <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+          </div>
+          <div class="mm-notice" role="status" hidden>Street map images are blocked here. Showing a grid; pins and the zone still work.</div>
+          <div class="mm-attr"></div>`;
+        const tilesEl = el.querySelector('.mm-tiles');
+        const svg = el.querySelector('.mm-overlay');
+        const markersEl = el.querySelector('.mm-markers');
+        const popupEl = el.querySelector('.mm-popup');
+        const popupTitle = el.querySelector('.mm-popup-title');
+        const popupText = el.querySelector('.mm-popup-text');
+        const noticeEl = el.querySelector('.mm-notice');
+        const zoomInBtn = el.querySelector('[data-zoom="1"]');
+        const zoomOutBtn = el.querySelector('[data-zoom="-1"]');
+        el.querySelector('.mm-attr').textContent = opts.attribution || '';
+
+        // --- coordinates ---
+        const centerPx = () => project(center.lat, center.lng, zoom);
+        function toScreen(lat, lng) {
+          const p = project(lat, lng, zoom);
+          const c = centerPx();
+          return { x: p.x - c.x + w / 2, y: p.y - c.y + h / 2 };
+        }
+        function toLatLng(x, y) {
+          const c = centerPx();
+          return unproject(c.x + x - w / 2, c.y + y - h / 2, zoom);
+        }
+        const metersPerPixel = (lat) => EARTH_CIRC * Math.cos(lat * Math.PI / 180) / (TILE * 2 ** zoom);
+
+        // --- rendering ---
+        function renderTiles() {
+          if (!opts.tileUrl) return;
+          const c = centerPx();
+          const left = c.x - w / 2;
+          const top = c.y - h / 2;
+          const n = 2 ** zoom;
+          const x0 = Math.floor(left / TILE);
+          const x1 = Math.floor((left + w) / TILE);
+          const y0 = Math.max(0, Math.floor(top / TILE));
+          const y1 = Math.min(n - 1, Math.floor((top + h) / TILE));
+          const needed = new Set();
+          for (let ty = y0; ty <= y1; ty++) {
+            for (let tx = x0; tx <= x1; tx++) {
+              const key = `${zoom}/${tx}/${ty}`;
+              needed.add(key);
+              let img = tileCache.get(key);
+              if (!img) {
+                img = new Image();
+                img.alt = '';
+                img.draggable = false;
+                img.decoding = 'async';
+                img.onload = () => { tileLoads++; noticeEl.hidden = true; };
+                img.onerror = () => {
+                  img.style.visibility = 'hidden';
+                  if (!tileLoads) {
+                    noticeEl.hidden = false;
+                    if (opts.onTilesBlocked) opts.onTilesBlocked();
+                  }
+                };
+                const wrappedX = ((tx % n) + n) % n;
+                img.src = opts.tileUrl.replace('{z}', zoom).replace('{x}', wrappedX).replace('{y}', ty);
+                tileCache.set(key, img);
+                tilesEl.appendChild(img);
+              }
+              img.style.transform = `translate(${Math.round(tx * TILE - left)}px, ${Math.round(ty * TILE - top)}px)`;
+            }
+          }
+          for (const [key, img] of tileCache) {
+            if (!needed.has(key)) { img.remove(); tileCache.delete(key); }
+          }
+        }
+
+        function render() {
+          if (raf) { cancelAnimationFrame(raf); raf = 0; }
+          renderTiles();
+          layers.forEach((layer) => layer._render());
+          positionPopup();
+        }
+        function schedule() {
+          if (!raf) raf = requestAnimationFrame(() => { raf = 0; render(); });
+        }
+        function measure() {
+          w = el.clientWidth;
+          h = el.clientHeight;
+        }
+        function updateZoomButtons() {
+          zoomInBtn.disabled = zoom >= maxZoom;
+          zoomOutBtn.disabled = zoom <= minZoom;
+        }
+
+        // --- popup ---
+        let popupOwner = null;
+        function fillPopup(p) {
+          popupTitle.textContent = p.title;
+          popupText.textContent = p.text || '';
+        }
+        function openPopupFor(marker) {
+          popupOwner = marker;
+          fillPopup(marker._popup());
+          popupEl.hidden = false;
+          positionPopup();
+        }
+        function closePopup() {
+          popupOwner = null;
+          popupEl.hidden = true;
+        }
+        function positionPopup() {
+          if (!popupOwner) return;
+          const [lat, lng] = popupOwner.getLatLng();
+          const p = toScreen(lat, lng);
+          popupEl.style.transform = `translate(${p.x}px, ${p.y}px) translate(-50%, calc(-100% - 16px))`;
+        }
+        popupEl.querySelector('.mm-popup-close').addEventListener('click', closePopup);
+
+        // --- view changes ---
+        function setCenterPx(x, y) {
+          center = unproject(x, y, zoom);
+        }
+        function zoomAround(pt, z) {
+          z = clamp(z, minZoom, maxZoom);
+          if (z === zoom) return;
+          cancelAnimationFrame(anim);
+          const ll = toLatLng(pt.x, pt.y);
+          zoom = z;
+          const p = project(ll.lat, ll.lng, zoom);
+          setCenterPx(p.x - (pt.x - w / 2), p.y - (pt.y - h / 2));
+          updateZoomButtons();
+          render();
+        }
+        function setZoom(z) { zoomAround({ x: w / 2, y: h / 2 }, z); }
+        function setView(latlng, z) {
+          cancelAnimationFrame(anim);
+          center = { lat: latlng[0], lng: latlng[1] };
+          if (z !== undefined) zoom = clamp(Math.round(z), minZoom, maxZoom);
+          updateZoomButtons();
+          render();
+        }
+        function flyTo(latlng, z, o = {}) {
+          cancelAnimationFrame(anim);
+          const duration = (o.duration ?? 0.6) * 1000;
+          zoom = clamp(Math.round(z ?? zoom), minZoom, maxZoom);
+          updateZoomButtons();
+          const from = centerPx();
+          const to = project(latlng[0], latlng[1], zoom);
+          const far = Math.hypot(to.x - from.x, to.y - from.y) > 3 * Math.max(w, h, 1);
+          if (duration <= 0 || far) { setView(latlng); return; }
+          const t0 = performance.now();
+          const step = (now) => {
+            const t = Math.min(1, (now - t0) / duration);
+            const k = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+            setCenterPx(from.x + (to.x - from.x) * k, from.y + (to.y - from.y) * k);
+            if (t >= 1) center = { lat: latlng[0], lng: latlng[1] };
+            render();
+            if (t < 1) anim = requestAnimationFrame(step);
+          };
+          anim = requestAnimationFrame(step);
+        }
+
+        // --- input: drag, pinch, click ---
+        const pointers = new Map();
+        let drag = null;
+        let pinch = null;
+        const localPoint = (cx, cy) => {
+          const r = el.getBoundingClientRect();
+          return { x: cx - r.left, y: cy - r.top };
+        };
+
+        el.addEventListener('pointerdown', (e) => {
+          if (e.target.closest('.mm-zoom, .mm-popup, .mm-marker, .mm-attr')) return;
+          if (e.pointerType === 'mouse' && e.button !== 0) return;
+          cancelAnimationFrame(anim);
+          try { el.setPointerCapture(e.pointerId); } catch (_) {}
+          pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          if (pointers.size === 1) {
+            drag = { sx: e.clientX, sy: e.clientY, c: centerPx(), moved: false };
+          } else if (pointers.size === 2) {
+            drag = null;
+            const [a, b] = [...pointers.values()];
+            pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) };
+          }
+        });
+
+        el.addEventListener('pointermove', (e) => {
+          if (!pointers.has(e.pointerId)) return;
+          pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          if (pinch && pointers.size === 2) {
+            const [a, b] = [...pointers.values()];
+            const d = Math.hypot(a.x - b.x, a.y - b.y);
+            const ratio = d / pinch.d;
+            if (ratio > 1.5 || ratio < 0.67) {
+              zoomAround(localPoint((a.x + b.x) / 2, (a.y + b.y) / 2), zoom + (ratio > 1 ? 1 : -1));
+              pinch.d = d;
+            }
+            return;
+          }
+          if (!drag) return;
+          const dx = e.clientX - drag.sx;
+          const dy = e.clientY - drag.sy;
+          if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+          drag.moved = true;
+          el.classList.add('dragging');
+          setCenterPx(drag.c.x - dx, drag.c.y - dy);
+          schedule();
+        });
+
+        function endPointer(e) {
+          if (!pointers.has(e.pointerId)) return;
+          pointers.delete(e.pointerId);
+          if (pointers.size < 2) pinch = null;
+          if (drag && pointers.size === 0) {
+            el.classList.remove('dragging');
+            if (!drag.moved && e.type === 'pointerup') {
+              const pt = localPoint(e.clientX, e.clientY);
+              const latlng = toLatLng(pt.x, pt.y);
+              closePopup();
+              clickHandlers.forEach((fn) => fn({ latlng }));
+            }
+            drag = null;
+          }
+        }
+        el.addEventListener('pointerup', endPointer);
+        el.addEventListener('pointercancel', endPointer);
+
+        let wheelAcc = 0;
+        el.addEventListener('wheel', (e) => {
+          e.preventDefault();
+          wheelAcc += e.deltaY;
+          if (Math.abs(wheelAcc) < 60) return;
+          zoomAround(localPoint(e.clientX, e.clientY), zoom + (wheelAcc < 0 ? 1 : -1));
+          wheelAcc = 0;
+        }, { passive: false });
+
+        el.addEventListener('dblclick', (e) => {
+          if (e.target.closest('.mm-zoom, .mm-popup, .mm-marker')) return;
+          zoomAround(localPoint(e.clientX, e.clientY), zoom + 1);
+        });
+
+        el.addEventListener('keydown', (e) => {
+          if (e.target !== el) return;
+          const c = centerPx();
+          const step = 80;
+          switch (e.key) {
+            case 'ArrowLeft': setCenterPx(c.x - step, c.y); break;
+            case 'ArrowRight': setCenterPx(c.x + step, c.y); break;
+            case 'ArrowUp': setCenterPx(c.x, c.y - step); break;
+            case 'ArrowDown': setCenterPx(c.x, c.y + step); break;
+            case '+': case '=': setZoom(zoom + 1); e.preventDefault(); return;
+            case '-': case '_': setZoom(zoom - 1); e.preventDefault(); return;
+            case 'Escape': closePopup(); return;
+            default: return;
+          }
+          e.preventDefault();
+          render();
+        });
+
+        zoomInBtn.addEventListener('click', () => setZoom(zoom + 1));
+        zoomOutBtn.addEventListener('click', () => setZoom(zoom - 1));
+
+        // --- layers ---
+        function circle(latlng, o) {
+          const node = document.createElementNS(SVG_NS, 'circle');
+          let ll = { lat: latlng[0], lng: latlng[1] };
+          let radius = o.radius;
+          const style = { fillOpacity: 0.14, weight: 2, ...o };
+          function applyStyle() {
+            node.setAttribute('stroke', style.color);
+            node.setAttribute('fill', style.fillColor);
+            node.setAttribute('fill-opacity', style.fillOpacity);
+            node.setAttribute('stroke-width', style.weight);
+            if (style.dashArray) node.setAttribute('stroke-dasharray', style.dashArray);
+          }
+          const layer = {
+            _render() {
+              const p = toScreen(ll.lat, ll.lng);
+              node.setAttribute('cx', p.x);
+              node.setAttribute('cy', p.y);
+              node.setAttribute('r', Math.max(0, radius / metersPerPixel(ll.lat)));
+            },
+            setLatLng(v) { ll = { lat: v[0], lng: v[1] }; layer._render(); return layer; },
+            setRadius(r) { radius = r; layer._render(); return layer; },
+            setStyle(s) { Object.assign(style, s); applyStyle(); return layer; }
+          };
+          applyStyle();
+          svg.appendChild(node);
+          layers.add(layer);
+          layer._render();
+          return layer;
+        }
+
+        function polyline(points, o) {
+          const node = document.createElementNS(SVG_NS, 'path');
+          let pts = points;
+          node.setAttribute('fill', 'none');
+          node.setAttribute('stroke', o.color);
+          node.setAttribute('stroke-width', o.weight ?? 3);
+          node.setAttribute('stroke-opacity', o.opacity ?? 1);
+          node.setAttribute('stroke-linecap', 'round');
+          node.setAttribute('stroke-linejoin', 'round');
+          if (o.dashArray) node.setAttribute('stroke-dasharray', o.dashArray);
+          const layer = {
+            _render() {
+              node.setAttribute('d', pts.map(([lat, lng], i) => {
+                const p = toScreen(lat, lng);
+                return `${i ? 'L' : 'M'}${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
+              }).join(' '));
+            },
+            setLatLngs(v) { pts = v; layer._render(); return layer; }
+          };
+          svg.appendChild(node);
+          layers.add(layer);
+          layer._render();
+          return layer;
+        }
+
+        function marker(latlng, o) {
+          const HIT = 40; // comfortable tap target around a small dot
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'mm-marker';
+          btn.style.width = `${HIT}px`;
+          btn.style.height = `${HIT}px`;
+          btn.style.zIndex = o.z || 1;
+          let ll = { lat: latlng[0], lng: latlng[1] };
+          let popup = null;
+          let added = false;
+          const setIcon = (icon) => { btn.innerHTML = icon.html; };
+          const setLabel = () => btn.setAttribute('aria-label', popup
+            ? `${popup.title}${popup.text ? ': ' + popup.text : ''}`
+            : (o.title || 'Map pin'));
+          setIcon(o.icon);
+          setLabel();
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (popup) openPopupFor(m);
+          });
+          const m = {
+            _render() {
+              const p = toScreen(ll.lat, ll.lng);
+              btn.style.transform = `translate(${p.x - HIT / 2}px, ${p.y - HIT / 2}px)`;
+            },
+            _popup: () => popup,
+            getLatLng: () => [ll.lat, ll.lng],
+            isAdded: () => added,
+            addTo() {
+              if (!added) { markersEl.appendChild(btn); layers.add(m); added = true; m._render(); }
+              return m;
+            },
+            remove() {
+              if (added) { btn.remove(); layers.delete(m); added = false; }
+              if (popupOwner === m) closePopup();
+              return m;
+            },
+            setLatLng(v) { ll = { lat: v[0], lng: v[1] }; m._render(); positionPopup(); return m; },
+            setIcon(icon) { setIcon(icon); return m; },
+            bindPopup(title, text) { popup = { title, text }; setLabel(); return m; },
+            setPopupContent(title, text) {
+              popup = { title, text };
+              setLabel();
+              if (popupOwner === m) fillPopup(popup);
+              return m;
+            },
+            openPopup() { if (popup && added) openPopupFor(m); return m; }
+          };
+          return m;
+        }
+
+        // --- start ---
+        measure();
+        updateZoomButtons();
+        render();
+        if ('ResizeObserver' in window) {
+          new ResizeObserver(() => { measure(); render(); }).observe(el);
+        } else {
+          window.addEventListener('resize', () => { measure(); render(); });
+        }
+
+        return {
+          setView, flyTo, setZoom,
+          getZoom: () => zoom,
+          getCenter: () => [center.lat, center.lng],
+          getContainer: () => el,
+          distance,
+          on(evt, fn) { if (evt === 'click') clickHandlers.push(fn); },
+          hasLayer: (layer) => (layer.isAdded ? layer.isAdded() : layers.has(layer)),
+          removeLayer: (layer) => (layer.remove ? layer.remove() : layers.delete(layer)),
+          closePopup,
+          circle, polyline, marker
+        };
+      }
+
+      return { createMap, distance };
+    })();
+
+    // ---------- Map ----------
+    const map = MiniMap.createMap(document.getElementById('map'), {
+      center: [state.geofence.lat, state.geofence.lng],
+      zoom: 14,
+      minZoom: 3,
+      maxZoom: 19,
+      tileUrl: 'https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+      attribution: 'Tiles © Esri',
+      onTilesBlocked: () => showEnvHelp('maps')
+    });
+
+    const zoneCircle = map.circle([state.geofence.lat, state.geofence.lng], {
+      radius: state.geofence.radius,
+      color: '#64748b',
+      fillColor: '#64748b',
+      fillOpacity: 0.14,
+      weight: 2,
+      dashArray: '6 6'
+    });
+
+    const historyLine = map.polyline([], {
+      color: '#38bdf8',
+      weight: 3,
+      opacity: 0.85,
+      dashArray: '5 7'
+    });
+
+    function makeYouIcon(isSos) {
+      return { html: `<div class="radar-dot ${isSos ? 'sos-active' : ''}"></div>` };
+    }
+    const memberIcon = { html: '<div class="member-dot"></div>' };
+
+    // Added to the map only once we actually know where you are
+    const youMarker = map.marker(DEFAULT_CENTER, { icon: makeYouIcon(false), title: 'You', z: 3 })
+      .bindPopup('You', '');
+
+    const memberMarkers = {};
+
+    function syncMemberMarkers() {
+      Object.values(memberMarkers).forEach((marker) => marker.remove());
+      Object.keys(memberMarkers).forEach((k) => delete memberMarkers[k]);
+      state.members.forEach((m) => {
+        memberMarkers[m.id] = map.marker([m.lat, m.lng], { icon: memberIcon, title: m.name, z: 2 })
+          .addTo()
+          .bindPopup(m.name, m.status);
+      });
+    }
+
+    // ---------- DOM ----------
+    const $ = (id) => document.getElementById(id);
+    const shareBtn = $('shareBtn');
+    const sosBtn = $('sosBtn');
+    const sosModal = $('sosModal');
+    const cancelSosBtn = $('cancelSosBtn');
+    const confirmSosBtn = $('confirmSosBtn');
+    const sosBanner = $('sosBanner');
+    const sosCoordsText = $('sosCoordsText');
+    const sosCallLink = $('sosCallLink');
+    const smsSosLink = $('smsSosLink');
+    const copySosLinkBtn = $('copySosLinkBtn');
+    const endSosBtn = $('endSosBtn');
+    const centerMeBtn = $('centerMeBtn');
+    const trailToggle = $('trailToggle');
+    const trailCount = $('trailCount');
+    const clearTrailBtn = $('clearTrailBtn');
+    const demoPinToggle = $('demoPinToggle');
+    const statusDot = $('statusDot');
+    const statusText = $('statusText');
+    const infoMessage = $('infoMessage');
+    const circleHeading = $('circleHeading');
+    const addMemberForm = $('addMemberForm');
+    const memberNameInput = $('memberNameInput');
+    const memberPlaceInput = $('memberPlaceInput');
+    const resetDemoBtn = $('resetDemoBtn');
+    const memberListEl = $('memberList');
+    const zoneStatusBadge = $('zoneStatusBadge');
+    const setZoneHereBtn = $('setZoneHereBtn');
+    const radiusSlider = $('radiusSlider');
+    const radiusValue = $('radiusValue');
+    const distanceText = $('distanceText');
+    const alertToast = $('alertToast');
+    const alertToastText = $('alertToastText');
+    const toastActionBtn = $('toastActionBtn');
+    const dismissToastBtn = $('dismissToastBtn');
+    const activityFeed = $('activityFeed');
+    const liveRegion = $('liveRegion');
+    const radarModal = $('radarModal');
+    const radarTargetName = $('radarTargetName');
+    const radarTargetStatus = $('radarTargetStatus');
+    const radarDistanceText = $('radarDistanceText');
+    const radarSignalText = $('radarSignalText');
+    const closeRadarBtn = $('closeRadarBtn');
+    const playPingSoundBtn = $('playPingSoundBtn');
+    const focusRadarTargetBtn = $('focusRadarTargetBtn');
+
+    const DEFAULT_INFO = 'Tap Share My Location to start, or Distance on a Circle member.';
+    function setInfo(text) { infoMessage.textContent = text; }
+
+    function announce(text) {
+      liveRegion.textContent = '';
+      setTimeout(() => { liveRegion.textContent = text; }, 50);
+    }
+
+    // ---------- Audio ----------
+    let audioCtx = null;
+    function playSonarBeep() {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(880, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(520, audioCtx.currentTime + 0.35);
+        gain.gain.setValueAtTime(0.25, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.4);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.42);
+      } catch (_) {}
+    }
+
+    // ---------- Modals (focus trap, Escape, backdrop click) ----------
+    let openModalEl = null;
+    let lastFocused = null;
+
+    function focusablesIn(el) {
+      return Array.from(el.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'))
+        .filter((n) => n.offsetParent !== null);
+    }
+    function openModal(el, initialFocus) {
+      lastFocused = document.activeElement;
+      el.classList.remove('hidden');
+      openModalEl = el;
+      (initialFocus || focusablesIn(el)[0]).focus();
+    }
+    function closeModal(el) {
+      el.classList.add('hidden');
+      if (openModalEl === el) openModalEl = null;
+      if (lastFocused && document.contains(lastFocused)) lastFocused.focus();
+    }
+    document.addEventListener('keydown', (e) => {
+      if (!openModalEl) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal(openModalEl);
+      } else if (e.key === 'Tab') {
+        const items = focusablesIn(openModalEl);
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    [sosModal, radarModal].forEach((el) => {
+      el.addEventListener('click', (e) => { if (e.target === el) closeModal(el); });
+    });
+
+    // ---------- Toast ----------
+    const TOAST_BASE = 'rounded-xl px-4 py-2 text-sm font-medium flex items-center justify-between gap-2 border';
+    const TOAST_STYLES = {
+      sos: 'bg-rose-500/15 text-rose-200 border-rose-500/40',
+      arrival: 'bg-emerald-500/15 text-emerald-200 border-emerald-500/40',
+      departure: 'bg-amber-500/15 text-amber-200 border-amber-500/40',
+      ping: 'bg-sky-500/15 text-sky-200 border-sky-500/40',
+      info: 'bg-slate-800 text-slate-200 border-slate-700'
+    };
+    let toastTimer = null;
+    let toastAction = null;
+
+    function showToast(message, type = 'info', action = null) {
+      alertToastText.textContent = message;
+      alertToast.className = `${TOAST_BASE} ${TOAST_STYLES[type] || TOAST_STYLES.info}`;
+      toastAction = action;
+      if (action) {
+        toastActionBtn.textContent = action.label;
+        toastActionBtn.classList.remove('hidden');
+      } else {
+        toastActionBtn.classList.add('hidden');
+      }
+      announce(message);
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, action ? 8000 : 5000);
+    }
+    function hideToast() {
+      clearTimeout(toastTimer);
+      alertToast.classList.add('hidden');
+      toastAction = null;
+    }
+
+    // ---------- Activity feed ----------
+    const ALERT_STYLES = {
+      sos: 'text-rose-400 font-bold',
+      arrival: 'text-emerald-400 font-medium',
+      departure: 'text-amber-400 font-medium',
+      ping: 'text-sky-400 font-medium',
+      info: 'text-slate-300'
+    };
+
+    function renderAlerts() {
+      activityFeed.innerHTML = '';
+      if (!state.alerts.length) {
+        const empty = document.createElement('li');
+        empty.className = 'text-slate-500';
+        empty.textContent = 'Share your location, check a distance, or turn on SOS to log events.';
+        activityFeed.appendChild(empty);
+        return;
+      }
+      state.alerts.forEach((item) => {
+        const row = document.createElement('li');
+        row.className = 'flex items-start justify-between gap-3 py-1.5 border-b border-slate-800/80 last:border-0';
+        const msg = document.createElement('span');
+        msg.className = ALERT_STYLES[item.type] || ALERT_STYLES.info;
+        msg.textContent = item.message;
+        const time = document.createElement('span');
+        time.className = 'text-xs text-slate-500 font-mono shrink-0 pt-0.5';
+        time.textContent = formatAlertTime(item);
+        if (isNum(item.ts)) time.title = new Date(item.ts).toLocaleString();
+        row.append(msg, time);
+        activityFeed.appendChild(row);
+      });
+    }
+
+    function logAlert(message, type) {
+      state.alerts.unshift({ message, type, ts: Date.now() });
+      if (state.alerts.length > MAX_ALERTS) state.alerts.length = MAX_ALERTS;
+      saveData();
+      renderAlerts();
+    }
+
+    // ---------- Member list ----------
+    const BADGE_BASE = 'px-1.5 py-0.5 rounded text-[11px] font-semibold border';
+    function selfBadge() {
+      if (state.sosActive) return { text: 'SOS', cls: 'bg-rose-500/20 text-rose-200 border-rose-500/40' };
+      if (state.locating) return { text: 'Locating', cls: 'bg-amber-500/15 text-amber-200 border-amber-500/40' };
+      if (state.sharing) return { text: 'Live', cls: 'bg-emerald-500/15 text-emerald-200 border-emerald-500/40' };
+      if (state.you.hasFix && state.you.source === 'manual') return { text: 'Demo pin', cls: 'bg-amber-500/15 text-amber-200 border-amber-500/40' };
+      if (state.you.hasFix && state.you.source === 'entered') return { text: 'Entered', cls: 'bg-sky-500/15 text-sky-200 border-sky-500/40' };
+      return { text: 'Off', cls: 'bg-slate-800 text-slate-300 border-slate-700' };
+    }
+
+    function dotHtml(person) {
+      if (person.isSelf && state.sosActive) {
+        return `<span class="relative flex w-3 h-3 shrink-0" aria-hidden="true">
+            <span class="absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75 animate-ping"></span>
+            <span class="relative inline-flex w-3 h-3 rounded-full bg-rose-500"></span>
+          </span>`;
+      }
+      let color = 'bg-sky-400';
+      if (person.isSelf) color = state.sharing ? 'bg-emerald-400' : (state.you.hasFix ? 'bg-amber-400' : 'bg-slate-500');
+      return `<span class="w-3 h-3 rounded-full shrink-0 ${color}" aria-hidden="true"></span>`;
+    }
+
+    function renderMembers() {
+      const all = [state.you, ...state.members];
+      youMarker.setPopupContent('You', state.you.status); // keep map popup in step with the list
+      circleHeading.textContent = `Your Circle (${all.length} ${all.length === 1 ? 'member' : 'members'})`;
+      memberListEl.innerHTML = '';
+
+      all.forEach((person) => {
+        const row = document.createElement('li');
+        row.className = 'rounded-xl bg-slate-900 hover:bg-slate-800/80 border border-slate-800 p-2 pl-3 transition flex items-center justify-between gap-1';
+
+        const badge = person.isSelf ? selfBadge() : { text: 'Demo', cls: 'bg-sky-500/10 text-sky-300 border-sky-500/30' };
+        const coords = person.isSelf && !state.you.hasFix ? '—' : `${person.lat.toFixed(4)}, ${person.lng.toFixed(4)}`;
+
+        const focusBtn = document.createElement('button');
+        focusBtn.type = 'button';
+        focusBtn.className = 'flex-1 min-h-[44px] text-left flex items-center justify-between gap-2 min-w-0';
+        focusBtn.setAttribute('aria-label', `Show ${person.name} on map`);
+        focusBtn.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0">
+            ${dotHtml(person)}
+            <div class="min-w-0">
+              <p class="text-sm font-semibold text-white truncate">${escapeHtml(person.name)}</p>
+              <p class="text-xs text-slate-400 truncate"><span class="${BADGE_BASE} ${badge.cls} mr-1">${escapeHtml(badge.text)}</span>${escapeHtml(person.status)}</p>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <p class="hidden sm:block text-[11px] font-mono text-slate-300">${coords}</p>
+            <p class="js-ago text-[11px] text-slate-500" data-ts="${isNum(person.updatedAt) ? person.updatedAt : ''}">${timeAgo(person.updatedAt)}</p>
+          </div>`;
+
+        focusBtn.addEventListener('click', () => {
+          if (person.isSelf) {
+            if (!state.you.hasFix) { showToast('Your location is off. Share it or set a demo pin first.', 'info'); return; }
+            flyTo([person.lat, person.lng], 15);
+            youMarker.openPopup();
+          } else if (memberMarkers[person.id]) {
+            flyTo([person.lat, person.lng], 15);
+            memberMarkers[person.id].openPopup();
+          }
+        });
+        row.appendChild(focusBtn);
+
+        if (!person.isSelf) {
+          const pingBtn = document.createElement('button');
+          pingBtn.type = 'button';
+          pingBtn.className = 'min-h-[44px] px-3 rounded-lg text-xs font-semibold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition shrink-0';
+          pingBtn.textContent = 'Distance';
+          pingBtn.setAttribute('aria-label', `Check distance to ${person.name}`);
+          pingBtn.setAttribute('aria-haspopup', 'dialog');
+          pingBtn.addEventListener('click', () => openDistanceCheck(person));
+          row.appendChild(pingBtn);
+
+          const removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.setAttribute('aria-label', `Remove ${person.name}`);
+          removeBtn.title = `Remove ${person.name}`;
+          removeBtn.className = 'w-11 h-11 rounded-lg text-lg text-slate-400 hover:text-rose-400 hover:bg-slate-800 transition shrink-0';
+          removeBtn.textContent = '×';
+          removeBtn.addEventListener('click', () => removeMember(person.id));
+          row.appendChild(removeBtn);
+        }
+
+        memberListEl.appendChild(row);
+      });
+    }
+
+    function refreshTimes() {
+      document.querySelectorAll('.js-ago').forEach((el) => {
+        el.textContent = timeAgo(el.dataset.ts ? Number(el.dataset.ts) : null);
+      });
+    }
+
+    function removeMember(id) {
+      const idx = state.members.findIndex((m) => m.id === id);
+      if (idx < 0) return;
+      const [removed] = state.members.splice(idx, 1);
+      if (state.radarTargetId === id && openModalEl === radarModal) closeModal(radarModal);
+      saveData();
+      syncMemberMarkers();
+      renderMembers();
+      showToast(`Removed ${removed.name}`, 'info', {
+        label: 'Undo',
+        run: () => {
+          state.members.splice(Math.min(idx, state.members.length), 0, removed);
+          saveData();
+          syncMemberMarkers();
+          renderMembers();
+          showToast(`Restored ${removed.name}`, 'info');
+        }
+      });
+    }
+
+    // ---------- Distance check ----------
+    function proximityLabel(d) {
+      if (d < 250) return 'Nearby (under 250 m)';
+      if (d < 1000) return 'In the neighborhood (under 1 km)';
+      return 'Farther away';
+    }
+
+    function refreshDistanceCheck() {
+      if (openModalEl !== radarModal) return;
+      const person = state.members.find((m) => m.id === state.radarTargetId);
+      if (!person) return;
+      radarTargetName.textContent = person.name;
+      radarTargetStatus.textContent = isNum(person.updatedAt)
+        ? `${person.status} · updated ${timeAgo(person.updatedAt).toLowerCase()}`
+        : `${person.status} · last update unknown`;
+      if (!state.you.hasFix) {
+        radarDistanceText.textContent = 'Your location is off';
+        radarSignalText.textContent = 'Share your location (or set a demo pin) to measure distance.';
+        return;
+      }
+      const d = map.distance([state.you.lat, state.you.lng], [person.lat, person.lng]);
+      radarDistanceText.textContent = `${formatDistance(d)} away`;
+      radarSignalText.textContent = proximityLabel(d);
+    }
+
+    function openDistanceCheck(person) {
+      state.radarTargetId = person.id;
+      openModal(radarModal, playPingSoundBtn);
+      refreshDistanceCheck();
+      logAlert(`Checked distance to ${person.name}`, 'ping');
+    }
+
+    // ---------- Geofence ----------
+    const ZONE_BADGE = {
+      inside: 'px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-500/30',
+      outside: 'px-2 py-0.5 rounded-full text-xs font-medium bg-amber-500/15 text-amber-300 border border-amber-500/30',
+      unknown: 'px-2 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700'
+    };
+
+    function checkGeofence(triggerAlert = true) {
+      if (!state.you.hasFix) {
+        distanceText.textContent = '—';
+        zoneStatusBadge.textContent = 'Location unknown';
+        zoneStatusBadge.className = ZONE_BADGE.unknown;
+        zoneCircle.setStyle({ color: '#64748b', fillColor: '#64748b' });
+        return;
+      }
+      const dist = map.distance([state.you.lat, state.you.lng], [state.geofence.lat, state.geofence.lng]);
+      const prev = state.geofence.wasInside;
+      const r = state.geofence.radius;
+      let isInside;
+      if (prev === null) isInside = dist <= r;
+      else if (prev) isInside = dist <= r + ZONE_HYSTERESIS_M;
+      else isInside = dist <= r - ZONE_HYSTERESIS_M;
+
+      distanceText.textContent = `${formatDistance(dist)} from center`;
+      zoneStatusBadge.textContent = isInside ? 'Inside zone' : 'Outside zone';
+      zoneStatusBadge.className = isInside ? ZONE_BADGE.inside : ZONE_BADGE.outside;
+      zoneCircle.setStyle({
+        color: isInside ? '#10b981' : '#f59e0b',
+        fillColor: isInside ? '#10b981' : '#f59e0b'
+      });
+
+      if (triggerAlert && prev !== null && isInside !== prev) {
+        const msg = isInside
+          ? `Arrived at ${state.geofence.name} Zone`
+          : `Left ${state.geofence.name} Zone (${formatDistance(dist)} from center)`;
+        const type = isInside ? 'arrival' : 'departure';
+        showToast(msg, type);
+        logAlert(msg, type);
+      }
+      state.geofence.wasInside = isInside;
+    }
+
+    // ---------- Trail ----------
+    function updateTrail() {
+      historyLine.setLatLngs(state.showTrail ? state.history : []);
+      trailCount.textContent = state.history.length;
+    }
+
+    // ---------- Status ----------
+    function updateStatusUI() {
+      let label = 'Location off';
+      let dot = 'bg-slate-400';
+      if (state.sosActive) { label = 'SOS mode'; dot = 'bg-rose-500 animate-pulse'; }
+      else if (state.locating) { label = 'Locating…'; dot = 'bg-amber-400 animate-pulse'; }
+      else if (state.sharing) { label = 'Sharing live'; dot = 'bg-emerald-400 animate-pulse'; }
+      else if (state.demoPinMode) { label = 'Demo pin mode'; dot = 'bg-amber-400'; }
+      statusText.textContent = label;
+      statusDot.className = `w-2 h-2 rounded-full ${dot}`;
+
+      const on = state.sharing || state.locating;
+      shareBtn.textContent = on ? 'Stop Sharing' : 'Share My Location';
+      shareBtn.setAttribute('aria-pressed', String(on));
+      shareBtn.className = on
+        ? 'min-h-[44px] px-4 rounded-lg text-sm font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition'
+        : 'min-h-[44px] px-4 rounded-lg text-sm font-semibold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition';
+    }
+
+    function mapsUrl() {
+      return `https://maps.google.com/?q=${state.you.lat.toFixed(6)},${state.you.lng.toFixed(6)}`;
+    }
+
+    function updateSosLinks() {
+      const body = state.you.hasFix
+        ? `I need help. My location: ${mapsUrl()}`
+        : 'I need help. My location is not available yet.';
+      smsSosLink.href = `sms:?&body=${encodeURIComponent(body)}`;
+      if (state.sosActive) {
+        sosCoordsText.textContent = state.you.hasFix
+          ? `Your location: ${state.you.lat.toFixed(5)}, ${state.you.lng.toFixed(5)} (${timeAgo(state.you.updatedAt).toLowerCase()})`
+          : (state.locating
+            ? 'Your location: waiting for GPS…'
+            : 'Your location is unknown. Enter it above, or say where you are when you call or text.');
+      }
+    }
+
+    function setYouPosition(lat, lng, statusMsg, source) {
+      Object.assign(state.you, { lat, lng, hasFix: true, source, updatedAt: Date.now() });
+      state.you.status = state.sosActive ? 'SOS mode on' : statusMsg;
+
+      state.history.push([lat, lng]);
+      if (state.history.length > MAX_TRAIL) state.history.splice(0, state.history.length - MAX_TRAIL);
+      updateTrail();
+
+      youMarker.addTo();
+      youMarker.setLatLng([lat, lng]);
+      youMarker.setPopupContent('You', state.you.status);
+
+      updateSosLinks();
+      renderMembers();
+      checkGeofence(true);
+      refreshDistanceCheck();
+    }
+
+    // ---------- Location sharing (continuous) ----------
+    let watchId = null;
+
+    let locateWatchdog = 0;
+    const BLOCKED_GPS_INFO = 'This preview blocks location access. Enter your location below, paste a Google Maps link, or turn on demo pin mode.';
+
+    // True when the page itself can't get GPS (in-app preview frame, http page, blocked by policy)
+    function gpsBlockedByViewer() {
+      let framed = false;
+      try { framed = window.self !== window.top; } catch (_) { framed = true; }
+      const policy = document.permissionsPolicy || document.featurePolicy;
+      const policyBlocks = !!(policy && typeof policy.allowsFeature === 'function' && !policy.allowsFeature('geolocation'));
+      return !window.isSecureContext || policyBlocks || framed;
+    }
+
+    function failLocation(blocked) {
+      stopSharing();
+      if (blocked) {
+        setInfo(BLOCKED_GPS_INFO);
+        showEnvHelp('gps');
+      } else {
+        setInfo('Location permission was denied, so sharing is off. Allow it in your browser settings, or enter your location below.');
+      }
+    }
+
+    function startSharing() {
+      if (!('geolocation' in navigator) || !window.isSecureContext) {
+        failLocation(true);
+        return;
+      }
+      if (state.demoPinMode) setDemoPinMode(false, true);
+      state.locating = true;
+      updateStatusUI();
+      renderMembers();
+      setInfo('Waiting for location permission and a GPS fix…');
+      watchId = navigator.geolocation.watchPosition(onPosition, onPositionError, {
+        enableHighAccuracy: true,
+        maximumAge: 5000,
+        timeout: 20000
+      });
+      // Some previews never answer at all; don't leave the user stuck on "Locating…"
+      clearTimeout(locateWatchdog);
+      locateWatchdog = setTimeout(() => {
+        if (state.locating && !state.sharing) failLocation(gpsBlockedByViewer());
+      }, 25000);
+    }
+
+    function onPosition(pos) {
+      clearTimeout(locateWatchdog);
+      const firstFixThisSession = !state.sharing;
+      state.locating = false;
+      state.sharing = true;
+      const { latitude, longitude, accuracy } = pos.coords;
+      setYouPosition(latitude, longitude, `Live GPS (±${Math.round(accuracy)} m)`, 'gps');
+      if (firstFixThisSession) {
+        flyTo([latitude, longitude], 15);
+        setInfo('Sharing live. Your pin updates as you move.');
+      }
+      updateStatusUI();
+    }
+
+    function onPositionError(err) {
+      if (err.code === 1) { // PERMISSION_DENIED: by the user, or by the preview frame
+        failLocation(gpsBlockedByViewer());
+        return;
+      }
+      if (state.sharing) { // temporary loss of signal; the watch keeps running
+        state.you.status = 'Weak GPS signal (last known spot)';
+        renderMembers();
+        return;
+      }
+      stopSharing();
+      setInfo("Couldn't get your location. Check that location services are on, then try again.");
+    }
+
+    function stopSharing() {
+      clearTimeout(locateWatchdog);
+      if (watchId !== null) {
+        navigator.geolocation.clearWatch(watchId);
+        watchId = null;
+      }
+      const wasSharing = state.sharing;
+      state.sharing = false;
+      state.locating = false;
+      if (state.you.hasFix && wasSharing && !state.sosActive) state.you.status = 'Sharing stopped (last known spot)';
+      updateStatusUI();
+      updateSosLinks();
+      renderMembers();
+    }
+
+    // Run an action from a button click or Enter in its inputs, without needing form submission
+    function onSubmitAction(form, inputs, button, action) {
+      button.addEventListener('click', action);
+      inputs.forEach((input) => input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); action(); }
+      }));
+      form.addEventListener('submit', (e) => { e.preventDefault(); action(); });
+    }
+
+    // ---------- Preview limitations help ----------
+    const envBlocked = { gps: false, maps: false };
+    let envHelpDismissed = false;
+    function showEnvHelp(kind) {
+      envBlocked[kind] = true;
+      const box = document.getElementById('envHelp');
+      const what = document.getElementById('envHelpWhat');
+      if (!box || !what) return;
+      what.textContent = envBlocked.gps && envBlocked.maps
+        ? 'location and street maps'
+        : (envBlocked.gps ? 'location access' : 'street map images');
+      if (!envHelpDismissed) box.classList.remove('hidden');
+    }
+    document.getElementById('envHelpClose').addEventListener('click', () => {
+      envHelpDismissed = true;
+      document.getElementById('envHelp').classList.add('hidden');
+    });
+
+    // ---------- Typed location (coordinates or a Google Maps link) ----------
+    function parseLatLng(text) {
+      let s = String(text || '').trim();
+      try { s = decodeURIComponent(s); } catch (_) {}
+      const num = '(-?\\d{1,3}(?:\\.\\d+)?)';
+      const patterns = [
+        new RegExp(`@${num},\\s*${num}`),                              // .../@38.89,-77.03,15z
+        new RegExp(`[?&](?:q|ll|query|center|destination)=${num},\\s*${num}`), // ?q=38.89,-77.03
+        new RegExp(`!3d${num}!4d${num}`),                             // ...!3d38.89!4d-77.03
+        new RegExp(`^${num}\\s*[,\\s]\\s*${num}$`)                     // 38.89, -77.03
+      ];
+      for (const re of patterns) {
+        const m = s.match(re);
+        if (m) {
+          const lat = Number(m[1]);
+          const lng = Number(m[2]);
+          if (Math.abs(lat) <= 90 && Math.abs(lng) <= 180) return [lat, lng];
+        }
+      }
+      return null;
+    }
+
+    const manualLocForm = $('manualLocForm');
+    const manualLocInput = $('manualLocInput');
+    function submitManualLocation() {
+      const ll = parseLatLng(manualLocInput.value);
+      if (!ll) {
+        showToast('Couldn’t read that. Try "38.8951, -77.0364" or paste a Google Maps link that shows a pin.', 'departure');
+        manualLocInput.focus();
+        return;
+      }
+      if (state.sharing || state.locating) stopSharing();
+      if (state.demoPinMode) setDemoPinMode(false, true);
+      setYouPosition(ll[0], ll[1], 'Location entered by you', 'entered');
+      flyTo(ll, 15);
+      setInfo('Using the location you entered. Update it any time, or tap Share My Location for live GPS.');
+      manualLocInput.value = '';
+      showToast('Location set', 'arrival');
+    }
+    // In-app previews block form submission, so wire the button and Enter key directly
+    onSubmitAction(manualLocForm, [manualLocInput], $('manualLocBtn'), submitManualLocation);
+
+    // ---------- Demo pin mode ----------
+    function setDemoPinMode(on, quiet = false) {
+      state.demoPinMode = on;
+      demoPinToggle.checked = on;
+      map.getContainer().classList.toggle('pin-mode', on);
+      if (on) {
+        if (state.sharing || state.locating) stopSharing();
+        setInfo('Demo pin mode: tap the map to place your pin. Live sharing is off.');
+      } else if (!quiet) {
+        setInfo(DEFAULT_INFO);
+      }
+      updateStatusUI();
+      renderMembers();
+    }
+
+    map.on('click', (e) => {
+      if (!state.demoPinMode) return; // stray taps never move your real location
+      setYouPosition(e.latlng.lat, e.latlng.lng, 'Demo pin', 'manual');
+    });
+
+    // ---------- SOS ----------
+    function activateSos() {
+      state.sosActive = true;
+      youMarker.setIcon(makeYouIcon(true));
+      state.you.status = 'SOS mode on';
+      sosBanner.classList.remove('hidden');
+      if (!state.sharing && !state.locating && !state.demoPinMode) startSharing();
+      updateSosLinks();
+      updateStatusUI();
+      renderMembers();
+      logAlert(state.you.hasFix
+        ? `SOS mode on at ${state.you.lat.toFixed(4)}, ${state.you.lng.toFixed(4)}`
+        : 'SOS mode on (location not yet known)', 'sos');
+      announce('SOS mode is on. Nobody has been contacted automatically. Call 911 or text your location.');
+      sosBanner.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+      sosCallLink.focus({ preventScroll: true });
+    }
+
+    function deactivateSos(log = true) {
+      if (!state.sosActive) return;
+      state.sosActive = false;
+      youMarker.setIcon(makeYouIcon(false));
+      sosBanner.classList.add('hidden');
+      state.you.status = state.sharing ? 'Sharing live' : (state.you.hasFix ? 'Last known spot' : 'Location off');
+      updateStatusUI();
+      renderMembers();
+      if (log) logAlert('SOS mode ended — marked safe', 'arrival');
+    }
+
+    sosBtn.addEventListener('click', () => {
+      if (state.sosActive) {
+        if (state.you.hasFix) flyTo([state.you.lat, state.you.lng], 16);
+        sosBanner.scrollIntoView({ block: 'start' });
+        sosCallLink.focus({ preventScroll: true });
+        return;
+      }
+      openModal(sosModal, cancelSosBtn);
+    });
+    cancelSosBtn.addEventListener('click', () => closeModal(sosModal));
+    confirmSosBtn.addEventListener('click', () => {
+      closeModal(sosModal);
+      activateSos();
+    });
+    endSosBtn.addEventListener('click', () => deactivateSos(true));
+
+    copySosLinkBtn.addEventListener('click', async () => {
+      if (!state.you.hasFix) { showToast('Your location isn’t known yet, so there’s no map link to copy.', 'sos'); return; }
+      const url = mapsUrl();
+      let ok = true;
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch (_) {
+        try {
+          const tmp = document.createElement('textarea');
+          tmp.value = url;
+          tmp.setAttribute('readonly', '');
+          tmp.style.position = 'fixed';
+          tmp.style.opacity = '0';
+          document.body.appendChild(tmp);
+          tmp.select();
+          ok = document.execCommand('copy');
+          document.body.removeChild(tmp);
+        } catch (_) { ok = false; }
+      }
+      copySosLinkBtn.textContent = ok ? 'Copied!' : 'Copy failed';
+      announce(ok ? 'Map link copied' : 'Could not copy the map link');
+      setTimeout(() => { copySosLinkBtn.textContent = 'Copy Map Link'; }, 2000);
+    });
+
+    // ---------- Other controls ----------
+    shareBtn.addEventListener('click', () => {
+      if (state.sharing || state.locating) {
+        stopSharing();
+        setInfo(state.sosActive
+          ? 'Sharing stopped. SOS mode still shows your last known spot.'
+          : 'Sharing stopped.');
+        return;
+      }
+      startSharing();
+    });
+
+    demoPinToggle.addEventListener('change', (e) => setDemoPinMode(e.target.checked));
+
+    centerMeBtn.addEventListener('click', () => {
+      if (!state.you.hasFix) { showToast('Your location is off. Share it or set a demo pin first.', 'info'); return; }
+      flyTo([state.you.lat, state.you.lng], 15);
+      youMarker.openPopup();
+    });
+
+    setZoneHereBtn.addEventListener('click', () => {
+      if (!state.you.hasFix) { showToast('Set your location first, then move the zone to it.', 'info'); return; }
+      state.geofence.lat = state.you.lat;
+      state.geofence.lng = state.you.lng;
+      state.geofence.wasInside = null; // new baseline, no false alert
+      zoneCircle.setLatLng([state.geofence.lat, state.geofence.lng]);
+      saveData();
+      checkGeofence(false);
+      showToast('Home Zone moved to your pin and saved', 'arrival');
+    });
+
+    function syncRadiusUI() {
+      radiusSlider.value = state.geofence.radius;
+      radiusValue.textContent = `${state.geofence.radius} m`;
+      radiusSlider.setAttribute('aria-valuetext', `${state.geofence.radius} meters`);
+    }
+
+    radiusSlider.addEventListener('input', (e) => {
+      state.geofence.radius = Number(e.target.value);
+      syncRadiusUI();
+      zoneCircle.setRadius(state.geofence.radius);
+      checkGeofence(true);
+    });
+    radiusSlider.addEventListener('change', saveData); // save once, when the user lets go
+
+    trailToggle.addEventListener('change', (e) => {
+      state.showTrail = e.target.checked;
+      updateTrail();
+    });
+
+    clearTrailBtn.addEventListener('click', () => {
+      state.history = state.you.hasFix ? [[state.you.lat, state.you.lng]] : [];
+      updateTrail();
+    });
+
+    function addMember() {
+      const name = cleanText(memberNameInput.value, '', 28);
+      if (!name) {
+        showToast('Enter a name first.', 'departure');
+        memberNameInput.focus();
+        return;
+      }
+      const place = cleanText(memberPlaceInput.value, 'Shared Location', 28);
+      const base = state.you.hasFix ? [state.you.lat, state.you.lng] : [state.geofence.lat, state.geofence.lng];
+
+      const newMember = {
+        id: 'm_' + Date.now(),
+        name,
+        lat: base[0] + (Math.random() - 0.5) * 0.012,
+        lng: base[1] + (Math.random() - 0.5) * 0.012,
+        status: place,
+        updatedAt: Date.now()
+      };
+
+      state.members.push(newMember);
+      saveData();
+      syncMemberMarkers();
+      renderMembers();
+      memberNameInput.value = '';
+      memberPlaceInput.value = '';
+      memberNameInput.focus();
+      flyTo([newMember.lat, newMember.lng], 15);
+      showToast(`Added ${name} (demo location)`, 'info');
+    }
+    onSubmitAction(addMemberForm, [memberNameInput, memberPlaceInput], $('addMemberBtn'), addMember);
+
+    resetDemoBtn.addEventListener('click', () => {
+      const snapshot = {
+        members: state.members.slice(),
+        geofence: { ...state.geofence },
+        alerts: state.alerts.slice(),
+        history: state.history.slice()
+      };
+      const fresh = getDefaultData();
+      deactivateSos(false);
+      applyData(fresh.members, { ...fresh.geofence, wasInside: null }, fresh.alerts,
+        state.you.hasFix ? [[state.you.lat, state.you.lng]] : []);
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      showToast('Demo data reset', 'info', {
+        label: 'Undo',
+        run: () => {
+          applyData(snapshot.members, { ...snapshot.geofence, wasInside: null }, snapshot.alerts, snapshot.history);
+          saveData();
+          showToast('Demo data restored', 'info');
+        }
+      });
+    });
+
+    function applyData(members, geofence, alerts, history) {
+      state.members = members;
+      state.geofence = geofence;
+      state.alerts = alerts;
+      state.history = history;
+      zoneCircle.setLatLng([geofence.lat, geofence.lng]);
+      zoneCircle.setRadius(geofence.radius);
+      syncRadiusUI();
+      syncMemberMarkers();
+      renderMembers();
+      renderAlerts();
+      updateTrail();
+      checkGeofence(false);
+    }
+
+    // Distance check modal
+    closeRadarBtn.addEventListener('click', () => closeModal(radarModal));
+    playPingSoundBtn.addEventListener('click', playSonarBeep);
+    focusRadarTargetBtn.addEventListener('click', () => {
+      const target = state.members.find((m) => m.id === state.radarTargetId);
+      closeModal(radarModal);
+      if (target && memberMarkers[target.id]) {
+        flyTo([target.lat, target.lng], 16);
+        memberMarkers[target.id].openPopup();
+      }
+    });
+
+    // Toast controls
+    toastActionBtn.addEventListener('click', () => {
+      const action = toastAction;
+      hideToast();
+      if (action) action.run();
+    });
+    dismissToastBtn.addEventListener('click', hideToast);
+
+    // ---------- Initial render ----------
+    syncRadiusUI();
+    syncMemberMarkers();
+    renderMembers();
+    renderAlerts();
+    checkGeofence(false);
+    updateTrail();
+    updateStatusUI();
+
+    setInterval(() => {
+      refreshTimes();
+      if (state.sosActive) updateSosLinks();
+    }, 30000);
+  </script>
+</body>
+</html>
